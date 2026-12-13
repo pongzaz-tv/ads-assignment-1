@@ -114,7 +114,7 @@ def big_omega_witness() -> tuple[float, int]:
 
 def big_theta_witness() -> tuple[float, float, int]:
     """Return (c1, c2, n0) proving t_Theta(n) = a3*n^2 - b3*n + d3 is in Theta(n^2).
-3. Big-Theta: t_Theta(n) = 3n^2 - 12n + 8   in Theta(n^2)
+    3. Big-Theta: t_Theta(n) = 3n^2 - 12n + 8   in Theta(n^2)
     Requirements:
       - c1 > 0, c2 > 0, and n0 >= 0 (n0 is an integer)
       - c2 * n^2 <= t_Theta(n) <= c1 * n^2 for ALL integers n >= n0
