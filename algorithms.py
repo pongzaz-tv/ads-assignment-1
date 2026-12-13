@@ -9,6 +9,15 @@ def sum_divisible_in_range(low: int, high: int, k: int) -> int:
 
     Target Time Complexity: O(1)
     """
+    if(low<=high):
+        low = ((low + k - 1) // k) * k 
+        high = (high // k) * k
+        count = ((high - low) // k ) + 1
+        sum = count * (high + low) // 2
+        return sum
+    else:
+        return 0
+
     # TODO (Commit 3): Implement in O(1) time without looping over the range
     pass
 
