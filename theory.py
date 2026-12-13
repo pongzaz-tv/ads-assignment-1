@@ -74,11 +74,11 @@ def snippet_complexities() -> dict[str, str]:
     """Return a dict mapping 'snippet_1'..'snippet_5' to their tight Big-O class."""
     # TODO (Commit 2): Replace each empty string with the tightest Big-O class
     return {
-        "snippet_1": "",
-        "snippet_2": "",
-        "snippet_3": "",
-        "snippet_4": "",
-        "snippet_5": "",
+        "snippet_1": "O(n)",
+        "snippet_2": "O(log n)",
+        "snippet_3": "O(n log n)",
+        "snippet_4": "O(n^2)",
+        "snippet_5": "O(n^3)",
     }
 
 
@@ -92,7 +92,7 @@ def snippet_complexities() -> dict[str, str]:
 
 def big_o_witness() -> tuple[float, int]:
     """Return (c, n0) proving t_O(n) = a1*n^2 + b1*n + d1 is in O(n^2).
-
+1. Big-O:     t_O(n)     = 9n^2 + 15n + 20   in O(n^2)
     Requirements:
       - c > 0 and n0 >= 0 (n0 is an integer)
       - 0 <= t_O(n) <= c * n^2 for ALL integers n >= n0
@@ -103,7 +103,7 @@ def big_o_witness() -> tuple[float, int]:
 
 def big_omega_witness() -> tuple[float, int]:
     """Return (c, n0) proving t_Omega(n) = a2*n^3 - b2*n^2 is in Omega(n^3).
-
+2. Big-Omega: t_Omega(n) = 3n^3 - 14n^2          in Omega(n^3)
     Requirements:
       - c > 0 and n0 >= 0 (n0 is an integer)
       - t_Omega(n) >= c * n^3 for ALL integers n >= n0
@@ -114,7 +114,7 @@ def big_omega_witness() -> tuple[float, int]:
 
 def big_theta_witness() -> tuple[float, float, int]:
     """Return (c1, c2, n0) proving t_Theta(n) = a3*n^2 - b3*n + d3 is in Theta(n^2).
-
+3. Big-Theta: t_Theta(n) = 3n^2 - 12n + 8   in Theta(n^2)
     Requirements:
       - c1 > 0, c2 > 0, and n0 >= 0 (n0 is an integer)
       - c2 * n^2 <= t_Theta(n) <= c1 * n^2 for ALL integers n >= n0
