@@ -37,6 +37,21 @@ def find_balance_point(weights: list[int]) -> int:
 
     Target Time Complexity: O(n)
     """
+    if(weights==[]):
+        return -1
+    if(len(weights)==1):
+        return 0
+    total = sum(weights)
+    left_sum = 0
+    i=right_sum=0
+    while(i < len(weights)):
+        right_sum = total - left_sum - weights[i]
+        if(left_sum == right_sum):
+            return i
+        left_sum += weights[i]
+        i += 1
+    return -1
+
     # TODO (Commit 4): Implement in O(n) time (avoid nested loops or slicing sum)
     pass
 
